@@ -15,6 +15,7 @@ The old background::
 ![screen shot 2016-12-13 at 5 02 12 pm](https://cloud.githubusercontent.com/assets/1409121/21161284/f24b78e0-c155-11e6-8ef8-dd61f43e6a38.png)
 
 **Icons**
+
 Our use of icons has been fairly rudimentary. Find the best icon we can to convey something, and then try to use it consistently to mean that throughout the platform. 
 
 For example, these are Filter, Fork Map, and New Map.
@@ -29,6 +30,7 @@ and these represent the concepts of a Topic in metamaps, and a Synapse
 I think overall, our icons are lacking their own unique style and cohesiveness, and are still somewhat confusing to our users. 
 
 **Fonts**
+
 We use the din-regular, and din-medium font heavily, and primarily throughout metamaps
 http://ufonts.com/fonts/din-regular.html
 
@@ -70,6 +72,7 @@ Although the icons themselves are configurable, and could look and feel complete
 ![screen shot 2016-12-13 at 4 14 54 pm](https://cloud.githubusercontent.com/assets/1409121/21160120/b4baf536-c151-11e6-8fac-fc8eac33bb6a.png)
 
 **The Map "InfoBox"**
+
 This element exists to 
 - display map details
 - allow the editing of map `name`, `description`, `permission` and `collaborators`
@@ -77,6 +80,7 @@ This element exists to
 ![screen shot 2016-12-13 at 4 16 56 pm](https://cloud.githubusercontent.com/assets/1409121/21159566/ba6d06a6-c14f-11e6-9b95-db4caedab53d.png)
 
 **The Map Card**
+
 This is one of the most newly redesigned elements that we have, hopefully showing the forward, in terms of design. One component of this is the layering of information into states, like hover and non-hover, in more nuanced and sophisticated ways that aid information hierarchy and interaction. 
 
 normal appearance
@@ -88,11 +92,13 @@ hover state
 ![screen shot 2016-12-13 at 4 16 16 pm](https://cloud.githubusercontent.com/assets/1409121/21159802/7d482e26-c150-11e6-93a0-a070933c33ba.png)
 
 **The Topic Card**
+
 As much as possible, we've taken an approach of providing in-place editing, that is simple as clicking on it to change it (given that you have the right permission). So when you hover over something, and see a little pencil appear, you know that means you can click it to change it. 
 
 ![screen shot 2016-12-13 at 4 17 38 pm](https://cloud.githubusercontent.com/assets/1409121/21160549/448852de-c153-11e6-9a90-107d9c9941d9.png)
 
 **Working With Information**
+
 There is the rough concept, when you are working on a map, that you are working with something similar to a set of files on your computer. Everything should be selectable, create-able, removable, movable, right-clickable, etc. We use multi-layered dropdown threads in multiple areas of the platform. 
 
 ![screen shot 2016-12-13 at 4 45 40 pm](https://cloud.githubusercontent.com/assets/1409121/21160712/d05742c0-c153-11e6-923a-7fcdb803f1da.png)
