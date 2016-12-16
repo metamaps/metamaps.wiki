@@ -1,3 +1,6 @@
+The wiki functionality does not have comments, to leave comments related to this document go to this thread
+https://github.com/metamaps/metamaps/issues/983
+
 **Basics**
 
 The Metamaps logo has been, for basically its whole life, in the Vinyl font. It seems to relate to the playfulness that we've brought to metamaps, and the italics lean forward with momentum, pointing towards the future, which has always been another strong dimension of metamaps.
